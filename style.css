@@ -1,0 +1,246 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+body{
+    background-color: black;
+}
+.main {
+    background-image: url(assets/images/background_img.jpg);
+    height: 70vh;
+    position: relative;
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: max(1500px, 100vw);
+
+}
+
+.main .box {
+    height: 70vh;
+    width: 100%;
+    opacity: 0.70;
+    background-color: black;
+    position: absolute;
+    top: 0;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 80vw;
+    margin: auto;
+
+}
+
+nav span>img {
+    position: relative;
+    top:10px;
+    z-index: 1;
+}
+
+nav div :nth-child(1) {
+    position: relative;
+    z-index: 1;
+    border-radius: 4px;
+}
+
+nav div :nth-child(2) {
+    position: relative;
+    z-index: 1;
+    border-radius: 4px;
+
+}
+
+.hero {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    position: relative;
+    top: 120px;
+}
+
+.hero> :nth-child(1) {
+    color: white;
+    font-weight: bold;
+    font-size: 65px;
+    z-index: 1;
+    text-align: center;
+}
+
+.hero> :nth-child(2) {
+    color: white;
+    font-weight: bold;
+    font-size: 65px;
+    z-index: 1;
+    text-align: center;
+}
+
+.hero> :nth-child(3) {
+    color: white;
+    font-weight: bold;
+    z-index: 1;
+    font-size:20px;
+    text-align: center;
+
+}
+
+.hero> :nth-child(4) {
+    color: white;
+    z-index: 1;
+    position: relative;
+    top:27px;
+    text-align: center;
+}
+
+.hero .last_part{
+    display: flex;
+    direction: row;
+    gap:20px;
+    position: relative;
+    top:45px;
+}
+
+.separation{
+    background-color: rgba(76, 73, 73, 0.666);
+    height:8px;
+    width:100%;  
+    opacity: 0.77;
+}
+.btn{
+    padding: 3px 22px;
+    font-size: 30px;
+    font-weight: bold;
+    color:white;
+}
+.t_btn{
+    background-color: rgba(23, 23, 23, 0.89);
+    color: white;
+
+}
+
+.r_btn{
+    background-color: red;
+    color:white;
+    border-radius:5px;
+    
+}
+
+.last_part > input{
+    padding: 8px 120px 21px 20px;
+    font-size: 16px;
+}
+.btns :nth-child(1){
+    padding:2px 18px 0px 26px;
+    background-color: (23,23,23,0.4);
+    border-color: white;
+    cursor: pointer;
+}
+.btns :nth-child(2){
+    padding:2px 18px 0px 22px;
+    background-color: (23,23,23,0.4);
+    border-color: white;
+    cursor: pointer;
+}
+.trending > p {
+    font-size: large;
+    font-weight: bold;
+    color:white;
+    position: relative;
+    top:10px;
+}
+.trend_img{
+   display: flex;
+   gap:100px;
+   padding: 24px 56px;
+   align-items: center;
+    justify-content: center;
+}
+.trend_img *{
+   border-radius: 7px;
+}
+.middle_last > p{
+    color:white;
+    font-size: large;
+    font-weight: bold;
+    position: relative;
+    bottom: 18px;
+}
+
+.middle_flex{
+    display: flex;
+    position: relative;
+    gap:20px;
+}
+.d_box{
+    border: 2px solid rgba(175, 171, 171, 0.89);
+    color: white;
+    margin: -12px 0px 0px;
+    padding: 24px 24px 96px;
+    border-radius:5px ;
+    background-color: #444043;
+    
+   
+
+    
+}
+.d_box > span{
+   font-size: 20px;
+   font-weight: bolder;
+   color: white;
+   text-decoration: white;
+   position: relative;
+   bottom: 10px;
+   right: 12px;
+   
+}
+section.first>div {
+    display: flex;
+    flex-direction: column;
+    padding: 34px 0;
+}
+
+section.first>div :nth-child(1) {
+    font-size: 48px;
+    font-weight: bolder;
+}
+
+
+section.first>div :nth-child(2) {
+    font-size: 24px;
+
+}
+
+
+.faq h2 {
+    text-align: center;
+    font-size: 48px;
+}
+
+.faq {
+    background: black;
+    color: white;
+    padding: 34px;
+}
+
+.faqbox:hover {
+    background-color: #414141;
+    color: white;
+}
+
+.faqbox svg {
+    filter: invert(1);
+}
+
+.faqbox {
+    transition: all 1s ease-out;
+    font-size: 24px;
+    display: flex;
+    justify-content: space-between;
+    background-color: #2d2d2d;
+    padding: 24px;
+    max-width: 60vw;
+    margin: 34px auto;
+    cursor: pointer;
+}
